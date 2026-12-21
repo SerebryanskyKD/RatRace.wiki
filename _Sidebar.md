@@ -1,25 +1,26 @@
-**Getting Started**
-- [Home](Home)
-- [Installation](Getting-Started)
-- [Controls](Controls)
+**Начало работы**
+- [Главная](Home)
+- [Начало игры](Начало-игры)
+- [Управление](Управление)
 
-**Gameplay**
-- [Game Rules](Game-Rules)
-- [Cat Paws](Cat-Paws)
-- [Plague Rat](Plague-Rat)
-- [Tug of War](Tug-of-War)
-- [Random Match](Random-Match)
-- [Local Multiplayer](Local-Multiplayer)
+**Игровой процесс**
+- [Правила игры](Правила-игры)
+- [Кошачьи лапы](Кошачьи-лапы)
+- [Чумная крыса](Чумная-крыса)
+- [Перетягивание каната](Перетягивание-каната)
+- [Случайный матч](Случайный-матч)
+- [Локальный мультиплеер](Локальный-мультиплеер)
 
-**Development**
-- [Technical Architecture](Technical-Architecture)
-- [Build Instructions](Build-Instructions)
-- [Testing and QA](Testing-and-QA)
-- [Performance](Performance)
+**Разработка**
+- [Техническая архитектура](Техническая-архитектура)
+- [Инструкция по сборке](Инструкция-по-сборке)
+- [Тестирование](Тестирование)
+- [Производительность](Производительность)
 
-**Project**
-- [Known Issues](Known-Issues)
-- [Roadmap](Roadmap)
-- [Version History](Version-History)
-- [GitHub Repository](https://github.com/SerebryanskyKD/RatRace)
-- [Releases](https://github.com/SerebryanskyKD/RatRace/releases)
+**Проект**
+- [Известные проблемы](Известные-проблемы)
+- [План развития](План-развития)
+- [История версий](История-версий)
+- [Дизайн-документ](Дизайн-документ)
+- [Репозиторий GitHub](https://github.com/SerebryanskyKD/RatRace)
+- [Релизы](https://github.com/SerebryanskyKD/RatRace/releases)
